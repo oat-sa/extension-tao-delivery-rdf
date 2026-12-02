@@ -24,6 +24,7 @@ declare(strict_types=1);
 
 namespace oat\taoDeliveryRdf\test\unit\model\Delivery\Presentation\Web\RequestHandler;
 
+use GuzzleHttp\Psr7\Utils;
 use oat\generis\test\MockObject;
 use oat\generis\test\TestCase;
 use oat\taoDeliveryRdf\model\Delivery\Presentation\Web\RequestHandler\UrlEncodedFormDeliveryPatchRequestHandler;
@@ -91,6 +92,6 @@ class UrlEncodedFormDeliveryPatchRequestHandlerTest extends TestCase
         $this->requestMock
             ->expects(static::once())
             ->method('getBody')
-            ->willReturn($body);
+            ->willReturn(Utils::streamFor($body));
     }
 }
