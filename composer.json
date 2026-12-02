@@ -29,6 +29,9 @@
     "oat-sa/extension-tao-test": ">=15.0.0",
     "oat-sa/extension-tao-testqti": ">=48.7.0"
   },
+  "require-dev": {
+    "guzzlehttp/psr7": "^2.0 || ^3.0"
+  },
   "autoload": {
     "psr-4": {
       "oat\\taoDeliveryRdf\\": ""
